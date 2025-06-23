@@ -396,6 +396,7 @@ export class SettingsComponent implements OnInit {
 
     // Hole IP-Adresse des Servers aus Environment
     this.serverAddress = environment.baseUrl;
+    console.log('Server address: ' + this.serverAddress);
     this.operationStartTime = null;
     this.operationEndTime = null;
   }

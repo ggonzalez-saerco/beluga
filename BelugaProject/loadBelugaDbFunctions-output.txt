@@ -1,8 +1,8 @@
 ----------------------------------------------------------------------
-2025-06-20_15:25:55 loadBelugaDbFunctions.sh Version 4-0-0
+2025-06-23_09:02:37 loadBelugaDbFunctions.sh Version 4-0-0
 ----------------------------------------------------------------------
 ----------------------------------------------------------------------
-2025-06-20_15:25:55 running loadBelugaDbFunctions.SQL ...
+2025-06-23_09:02:37 running loadBelugaDbFunctions.SQL ...
 ----------------------------------------------------------------------
 -----------------------------------------------------
 Running this sql script creates the stored
@@ -12,10 +12,10 @@ procedures and functions for the BelugaProject
 get BelugaDb Statistics
 -----------------------------------------------------
 CREATE FUNCTION
-2025-06-20_15:25:55 Done.
+2025-06-23_09:02:37 Done.
 ----------------------------------------------------------------------
-Start time was: 2025-06-20_15:25:55
-End time is...: 2025-06-20_15:25:55
+Start time was: 2025-06-23_09:02:37
+End time is...: 2025-06-23_09:02:37
 Script runtime in Min:Sec
 0:0
 Done. Yippie!
