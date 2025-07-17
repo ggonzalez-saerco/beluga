@@ -1690,21 +1690,6 @@ export class MapComponent implements OnInit {
   }
 
 
-  postData = async (data) => {
-    const url = environment.trikiURL + "post_beluga";
-    try {
-        const response = await axios.post(url, data, {
-            headers: {
-                "Content-Type": "application/json",
-            },
-        });
-
-    } catch (error) {
-        console.error("Error al enviar POST:", error);
-    }
-};
-
-
   /**
    * Erstellt oder aktualisiert ein Flugzeug aus JSON-Daten
    * @param planesJSONArray Aircraft
@@ -1712,9 +1697,6 @@ export class MapComponent implements OnInit {
   processAircraft(aircraftJSON: Aircraft) {
     // Boolean, ob Flugzeug bereits existiert hat
     let bNewAircraft: boolean = false;
-
-
-    this.postData(this.Planes);
 
 
     // Extrahiere hex aus JSON
