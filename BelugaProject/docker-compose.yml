@@ -31,11 +31,12 @@ services:
       - CONFIG_FILES_DIRECTORY=${CONFIG_FILES_DIRECTORY}
       - OPENSKY_NETWORK_USERNAME=${OPENSKY_NETWORK_USERNAME}
       - OPENSKY_NETWORK_PASSWORD=${OPENSKY_NETWORK_PASSWORD}
-      - PROD_BASE_URL_WEBAPP=${PROD_BASE_URL_WEBAPP}
+      - PROD_BASE_HOST_WEBAPP=${PROD_BASE_HOST_WEBAPP}
+      - PROD_BASE_PORT_WEBAPP=${PROD_BASE_PORT_WEBAPP}
       - GEOAPIFY_API_KEY=${GEOAPIFY_API_KEY}
       - CESIUM_ION_DEFAULTACCESSTOKEN=${CESIUM_ION_DEFAULTACCESSTOKEN}
     ports:
-      - "8080:8080"
+      - "${PROD_BASE_PORT_WEBAPP:-8080}:8080"
     extra_hosts:
       - "host.docker.internal:host-gateway"
     restart: always
@@ -47,7 +48,10 @@ services:
     image: belugaproject/belugaproject-webapp:4.0.0
     container_name: belugaproject-webapp
     environment:
-      - PROD_BASE_URL_WEBAPP=${PROD_BASE_URL_WEBAPP}
+      - PROD_BASE_HOST_WEBAPP=${PROD_BASE_HOST_WEBAPP}
+      - PROD_BASE_PORT_WEBAPP=${PROD_BASE_PORT_WEBAPP}
+      - TRIKI_HOST=${TRIKI_HOST:-triki-server}
+      - TRIKI_PORT=${TRIKI_PORT:-8092}
     ports:
       - "8090:80"
     extra_hosts:

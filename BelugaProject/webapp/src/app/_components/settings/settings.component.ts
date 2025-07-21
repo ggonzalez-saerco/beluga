@@ -119,7 +119,7 @@ export class SettingsComponent implements OnInit {
       const startUtc = this.getFormattedDate(new Date(this.operationStartTime!));
       const endUtc = this.getFormattedDate(new Date(this.operationEndTime!));    
     
-      this.http.get<any>(environment.trikiURL + 'stats_range', {
+      this.http.get<any>('http://' + environment.trikiHost + ':' + environment.trikiPort +'/stats_range', {
         params: {
           start: startUtc,
           end: endUtc
@@ -395,7 +395,7 @@ export class SettingsComponent implements OnInit {
     this.webgl = false;
 
     // Hole IP-Adresse des Servers aus Environment
-    this.serverAddress = environment.baseUrl;
+    this.serverAddress = environment.baseHost + ':' + environment.basePort;
     console.log('Server address: ' + this.serverAddress);
     this.operationStartTime = null;
     this.operationEndTime = null;
