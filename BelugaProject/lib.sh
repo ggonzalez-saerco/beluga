@@ -4,7 +4,9 @@
 set -euo pipefail
 
 # Global variables
-container_name_db=postgres
+##container_name_db=postgres
+# XXX to be used with triki
+container_name_db=belugaproject-postgres
 container_name_webapp=webapp
 container_name_server=server
 image_name_db=postgres

@@ -118,44 +118,45 @@ export class Globals {
   static aircraftTableIsVisible: boolean;
 
   // Server-Adresse
-  static serverUrl = environment.baseUrl;
+  static serverHost = environment.baseHost;
+  static serverPort = environment.basePort;
 
   // URL zum Server zum Aktualisieren der Flugzeuge von den Feedern
-  static urlGetPlanes = 'http://' + Globals.serverUrl + ':8080/getAircraftList';
+  static urlGetPlanes = 'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getAircraftList';
 
   // URL zum Server zum Aktualisieren der Flughäfen
   static urlGetAirports =
-    'http://' + Globals.serverUrl + ':8080/getAirportList';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getAirportList';
 
   // URL zum Server zum Holen aller Daten über ein Flugzeug aus der Datenbank
   static urlGetAircraftData =
-    'http://' + Globals.serverUrl + ':8080/getAllAircraftData';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getAllAircraftData';
 
   // URL zum Server zum Senden des Flugzeugs für die Range-Daten
   static urlPostRangeData: string =
-    'http://' + Globals.serverUrl + ':8080/postRangeData';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/postRangeData';
 
   // URL zum Server zum Holen von Range-Daten zwischen einem bestimmten Zeitraum
   static urlGetRangeDataBetweenTimestamps: string =
-    'http://' + Globals.serverUrl + ':8080/getRangeDataBetweenTimestamps';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getRangeDataBetweenTimestamps';
 
   // URL zum Server zum Holen von Konfigurations-Variablen
   static urlGetConfigurationData: string =
-    'http://' + Globals.serverUrl + ':8080/getConfigurationData';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getConfigurationData';
 
   // URL zum Server zum Holen der Trail-Daten eines Flugzeugs
   static urlGetTrailData: string =
-    'http://' + Globals.serverUrl + ':8080/getTrail';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getTrail';
 
   // URL zum Server zum Holen der ISS ohne Extent
   static urlGetISSWithoutExtent: string =
-    'http://' + Globals.serverUrl + ':8080/getIssWithoutExtent';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getIssWithoutExtent';
 
   // URL zum Server zum Holen der ISS ohne Extent
   static urlGetModelFromServer: string =
-    'http://' + Globals.serverUrl + ':8080/get3dModel';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/get3dModel';
 
   // URL zum Server zum Holen aller Trails
   static urlGetAllTrailData: string =
-    'http://' + Globals.serverUrl + ':8080/getAllTrails';
+    'http://' + Globals.serverHost + ':' + Globals.serverPort + '/getAllTrails';
 }

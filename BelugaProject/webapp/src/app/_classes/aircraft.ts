@@ -773,7 +773,7 @@ export class Aircraft {
   }
 
   async obtenerAvionesAlarma() {
-    const url = environment.trikiURL + 'aviones_alarma';
+    const url = 'http://' + environment.trikiHost + ':' + environment.trikiPort + '/aviones_alarma';
     try {
       const response = await axios.get(url);
       // Aquí la respuesta se tipa como un array de objetos Usuario
